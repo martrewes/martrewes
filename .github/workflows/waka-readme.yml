@@ -15,7 +15,7 @@ jobs:
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          WAKATIME_API_URL: "https://wakacraft.tech"
+          WAKATIME_API_URL: "https://wakacraft.tech/api/v1/"
           BAR_STYLE: "svg"
           SHOW_COMMIT: "True"
           SHOW_TIMEZONE: "True"
@@ -29,4 +29,4 @@ jobs:
           SHOW_LOC_CHART: "True"
           SHOW_LINES_OF_CODE: "True"
           SHOW_UPDATED_DATE: "True"
-          
+
