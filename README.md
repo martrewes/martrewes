@@ -4,7 +4,7 @@
 - 😄 Pronouns: He/Him
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-73%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-73%20hrs%2053%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
@@ -14,7 +14,7 @@
 
 > 📦 116.1 kB Used in GitHub's Storage 
  > 
-> 🏆 58 Contributions in the Year 2026
+> 🏆 61 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -38,24 +38,24 @@
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-C++                      1 hr 38 mins        ████████░░░░░░░░░░░░░░░░░   32.26 % 
-YAML                     1 hr 37 mins        ████████░░░░░░░░░░░░░░░░░   31.76 % 
-Markdown                 36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
-Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
-CMake                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+YAML                     1 hr 44 mins        ████████░░░░░░░░░░░░░░░░░   33.44 % 
+C++                      1 hr 38 mins        ████████░░░░░░░░░░░░░░░░░   31.47 % 
+Markdown                 36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
+Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
+CMake                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 20 mins       █████████████████████░░░░   85.21 % 
-Zed                      45 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+VS Code                  4 hrs 28 mins       █████████████████████░░░░   85.57 % 
+Zed                      45 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
 
 🐱‍💻 Projects: 
-fooyin-navidrome         3 hrs 48 mins       ███████████████████░░░░░░   74.89 % 
-waytime                  30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.95 % 
-martrewes                28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
-tex-docs                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+fooyin-navidrome         3 hrs 48 mins       ██████████████████░░░░░░░   73.04 % 
+martrewes                35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
+waytime                  30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+tex-docs                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
 
 💻 Operating System: 
-Linux                    5 hrs 5 mins        █████████████████████████   100.00 % 
+Linux                    5 hrs 13 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -71,7 +71,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 23:47:32 UTC
+ Last Updated on 17/12/2026 03:52:02 UTC
 <!--END_SECTION:waka-->
 
 | | |
