@@ -6,7 +6,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-73%20hrs%2056%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-194.73%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -38,24 +38,22 @@
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-YAML                     1 hr 45 mins        ████████░░░░░░░░░░░░░░░░░   33.31 % 
-C++                      1 hr 39 mins        ████████░░░░░░░░░░░░░░░░░   31.41 % 
-Markdown                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
-Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-CMake                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+YAML                     1 hr 45 mins        ██████████░░░░░░░░░░░░░░░   38.89 % 
+C++                      1 hr 39 mins        █████████░░░░░░░░░░░░░░░░   36.68 % 
+Markdown                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
+Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+CMake                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 31 mins       █████████████████████░░░░   85.71 % 
-Zed                      45 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+VS Code                  4 hrs 30 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-fooyin-navidrome         3 hrs 51 mins       ██████████████████░░░░░░░   73.04 % 
-martrewes                36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
-waytime                  30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-tex-docs                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+fooyin-navidrome         3 hrs 51 mins       █████████████████████░░░░   85.28 % 
+martrewes                36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+tex-docs                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
 
 💻 Operating System: 
-Linux                    5 hrs 16 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 30 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -71,7 +69,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 02:47:23 UTC
+ Last Updated on 21/12/2026 03:02:33 UTC
 <!--END_SECTION:waka-->
 
 | | |
