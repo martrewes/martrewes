@@ -6,7 +6,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-73%20hrs%2056%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-194.73%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -38,22 +38,19 @@
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-YAML                     1 hr 45 mins        ██████████░░░░░░░░░░░░░░░   38.89 % 
-C++                      1 hr 39 mins        █████████░░░░░░░░░░░░░░░░   36.68 % 
-Markdown                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
-Other                    15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
-CMake                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+Markdown                 1 min               █████████████████░░░░░░░░   67.42 % 
+C++                      47 secs             ████████░░░░░░░░░░░░░░░░░   31.79 % 
+Other                    1 sec               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 30 mins       █████████████████████████   100.00 % 
+VS Code                  2 mins              █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-fooyin-navidrome         3 hrs 51 mins       █████████████████████░░░░   85.28 % 
-martrewes                36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-tex-docs                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+fooyin-navidrome         2 mins              ██████████████████████░░░   90.00 % 
+martrewes                14 secs             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
 
 💻 Operating System: 
-Linux                    4 hrs 30 mins       █████████████████████████   100.00 % 
+Linux                    2 mins              █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C++** 
@@ -69,7 +66,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 04:49:17 UTC
+ Last Updated on 23/12/2026 03:58:40 UTC
 <!--END_SECTION:waka-->
 
 | | |
