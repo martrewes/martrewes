@@ -38,19 +38,16 @@
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-Markdown                 1 min               █████████████████░░░░░░░░   67.42 % 
-C++                      47 secs             ████████░░░░░░░░░░░░░░░░░   31.79 % 
-Other                    1 sec               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  2 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-fooyin-navidrome         2 mins              ██████████████████████░░░   90.00 % 
-martrewes                14 secs             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    2 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 **I Mostly Code in C++** 
@@ -66,7 +63,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 23/12/2026 03:58:40 UTC
+ Last Updated on 24/12/2026 04:02:32 UTC
 <!--END_SECTION:waka-->
 
 | | |
